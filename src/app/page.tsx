@@ -40,7 +40,7 @@ export default function LandingPage() {
         {
           name: "Contact",          id: "#contact"},
       ]}
-      brandName="JP Business Web Design"
+      brandName="JPBusinessDesigns.com"
     />
   </div>
 
@@ -48,7 +48,7 @@ export default function LandingPage() {
       <HeroLogoBillboard
       background={{
         variant: "sparkles-gradient"}}
-      logoText="JP BUSINESS WEB DESIGN"
+      logoText="JPBUSINESSDESIGNS.COM"
       description="Transforming business visions into premium, conversion-ready digital experiences. Elevate your brand with sophisticated design."
       buttons={[
         {
@@ -217,7 +217,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      logoText="JP BUSINESS WEB DESIGN"
+      logoText="JPBUSINESSDESIGNS.COM"
     />
   </div>
       </ReactLenis>
