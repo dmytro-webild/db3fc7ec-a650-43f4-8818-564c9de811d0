@@ -163,6 +163,8 @@ export default function LandingPage() {
           id: "q2",          title: "Can I customize the templates?",          content: "Absolutely. Every template is fully customizable to match your brand colors, fonts, and content."},
         {
           id: "q3",          title: "Do you provide hosting?",          content: "While we don't provide direct hosting, we'll guide you through the process of setting up the best hosting for your site."},
+        {
+          id: "q4",          title: "Do you offer ongoing support?",          content: "Yes, we provide flexible monthly maintenance and support plans to keep your site updated, secure, and running at peak performance post-launch."},
       ]}
       sideTitle="Frequently Asked Questions"
       sideDescription="Everything you need to know about our web design process."
